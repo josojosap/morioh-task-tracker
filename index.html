@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Morioh Task Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Morioh Task Tracker</h1>
+    <form id="task-form" class="task-form">
+      <input id="task-input" type="text" placeholder="Add an IT assignment or task..." required />
+      <button type="submit">Add</button>
+    </form>
+    <div class="filters">
+      <button type="button" data-filter="all" class="active">All</button>
+      <button type="button" data-filter="active">Active</button>
+      <button type="button" data-filter="done">Done</button>
+    </div>
+    <ul id="task-list" class="task-list"></ul>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
